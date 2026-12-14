@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07",
-  "weekLabel": "2026/12/7週",
+  "updated": "2026-12-14",
+  "weekLabel": "2026/12/14週",
   "races": [
     {
       "genre": "競馬",
       "name": "函館・福島競馬 開催中",
-      "time": "今週末(12/12〜)",
+      "time": "今週末(12/19〜)",
       "status": "開催中",
       "statusColor": "bg-emerald-500/20 text-emerald-300",
       "href": "/keiba"
